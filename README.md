@@ -39,6 +39,24 @@ The metadata tables define which sources to process and how to load them. The pi
 | `risk_customer_summary` | Customer risk reporting |
 | `transaction_channel_summary` | Transaction activity by channel |
 
+## Databricks dashboard screenshots
+
+### Executive Dashboard
+
+![Executive Dashboard KPI cards](05_Dashboard/screenshots/executive-dashboard.webp)
+
+### Customer Insights
+
+![Customer segment and risk grade distributions](05_Dashboard/screenshots/customer-insights.webp)
+
+### Branch Performance
+
+![Deposits, customer counts, and transaction amounts by branch](05_Dashboard/screenshots/branch-performance.webp)
+
+### Payment Gateway Performance
+
+![Successful and failed transactions by gateway, and transaction volume by device](05_Dashboard/screenshots/payment-gateway-performance.webp)
+
 ## Run the project
 
 1. Import the repository into a Unity Catalog-enabled Databricks workspace. Use compute with access to your Azure SQL Server and the required catalog and volume permissions.
